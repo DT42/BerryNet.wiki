@@ -1,8 +1,10 @@
-# BerryNet Basics
+# Basics
 
 [[Installation]]
 
 [[Configuration]]
+
+# Tutorials
 
 [[Hello World]]
 
@@ -16,7 +18,7 @@
 
 [[LINE Agent]]
 
-# BerryNet Backends
+# BerryNet Engines
 
 TBD
 
