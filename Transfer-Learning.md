@@ -6,8 +6,7 @@ In the current of BerryNet, TinyYolo is used instead of YOLOv2.
 The major differences are:
 
 1. Create file yolo-obj.cfg with the same content as in `tiny-yolo.cfg`
-2. Download pre-trained weights of darknet reference model, `darknet.weights.12`, for the convolutional layers (6.1MB)
-https://drive.google.com/drive/folders/0B-oZJEwmkAObMzAtc2QzZDhyVGM?usp=sharing
+2. Download pre-trained weights of darknet reference model, `darknet.weights.12`, for the [convolutional layers](https://drive.google.com/drive/folders/0B-oZJEwmkAObMzAtc2QzZDhyVGM?usp=sharing) (6.1MB)
 
 The rest parts are the same as retraining YOLO.
 
