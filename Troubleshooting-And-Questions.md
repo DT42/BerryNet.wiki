@@ -10,4 +10,4 @@ There are 3 places for interaction with the community:
 
 1. [Google Group](https://groups.google.com/a/dt42.io/d/forum/berrynet)
 
-    For sharing project information and announcements. If you want to share something not belonging 1 and 2, please feel free to use Google Group.
+    For sharing project information and announcements. If you want to share something not belong to 1 and 2, please feel free to use Google Group.
