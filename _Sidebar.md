@@ -1,10 +1,10 @@
-# BerryNet Core
+# BerryNet Basics
 
 [[Installation]]
 
 [[Configuration]]
 
-[[Design Concepts]]
+[[Hello World]]
 
 # BerryNet Clients
 
@@ -29,6 +29,8 @@ TBD
 [[Troubleshooting]]
 
 [[Interaction]]
+
+[[Design Concepts]]
 
 #
 
