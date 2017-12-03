@@ -26,9 +26,7 @@ TBD
 
 # Community
 
-[[Troubleshooting]]
-
-[[Interaction]]
+[[Troubleshooting And Questions]]
 
 [[Design Concepts]]
 
