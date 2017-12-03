@@ -30,6 +30,8 @@
 
 [[TensorFlow Lite]]
 
+[[MXNet]]
+
 [[Model Management]]
 
 # Deep Learning
