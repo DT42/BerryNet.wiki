@@ -1,6 +1,6 @@
 # Enable Data Collector
 
-You might want to store the snapshot and inference results for data analysis.
+Data collector is useful if you want to store the snapshot and inference results for data analysis.
 
 Steps to enable data collector:
 
@@ -15,7 +15,7 @@ Steps to enable data collector:
     ```
     ...
     start | stop | status)
-	sudo systemctl $1 \
+        sudo systemctl $1 \
             ...
             # add the line below
             data_collector.service
