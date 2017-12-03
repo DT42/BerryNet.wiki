@@ -10,7 +10,7 @@ All the configurations are in `config.js`.
 
 * MQTT topics.
 
----
+
 # In the Future
 
 `config.js` will be replaced by plain configuration file(s) because configurations should be language-independent. One of BerryNet's design concepts is to support multi-language.
