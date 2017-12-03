@@ -1,4 +1,4 @@
-# Installation Steps
+# Steps
 
 Here are the steps to install BerryNet on RPi:
 
@@ -17,10 +17,10 @@ Here are the steps to install BerryNet on RPi:
 
 The installation will take a while.
 
-If the installation is completed successfully, next step is to optionally [configure](https://github.com/DT42/BerryNet/wiki/Configuration) your BerryNet.
+If the installation is completed successfully, next step is to [configure](https://github.com/DT42/BerryNet/wiki/Configuration) your BerryNet.
 
 ---
-# Installation Fails
+# Meet Troubles
 
 If the installation fails, you can
 
@@ -31,7 +31,7 @@ If the installation fails, you can
 and we will try our best to check it.
 
 ---
-# Installation in The Future
+# In The Future
 
 We are packaging BerryNet and its dependencies to be Debian packages. The long-term goal is that user only needs to execute 
 
