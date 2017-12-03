@@ -47,7 +47,18 @@ The default dashboard configuration file will be loaded.
 
 # Troubleshooting
 
+Q: I can not see anything on dashboard?
+A: If the data sources look like:
 
+![](https://user-images.githubusercontent.com/292790/33527319-1f812c3a-d814-11e7-831b-70158c7c88f8.png)
+
+please follow the steps in [this section](https://github.com/DT42/BerryNet/wiki/Dashboard/_edit#open-dashboard-on-your-computer).
+
+Q: The status of the data sources look good, but I still can not see anything on dashboard?
+A: Please [open an issue](https://github.com/DT42/BerryNet/issues/new) and share RPi's system log (`/var/log/syslog`) with us. We will help check the issue.
+
+Q: Can BerryNet support any other dashboard?
+A: Yes, if a dashboard supports MQTT, BerryNet can support it technically. Please [share](https://github.com/DT42/BerryNet/wiki/Troubleshooting-And-Questions) your favorite dashboard with the community, and we can try to integrate it into BerryNet.
 
 # Customization
 
