@@ -2,10 +2,34 @@
 
 You might want to store the snapshot and inference results for data analysis.
 
-To enable data collector, you can set the storage directory path in config.js:
+Steps to enable data collector:
 
-```
-config.storageDirPath = '<data-storage-dirpath>';
-```
+1. Set the storage directory path in config.js
 
-and restart BerryNet.
+    ```
+    config.storageDirPath = '<data-storage-dirpath>';
+    ```
+
+1. Modify `berrynet-manager` (in `/usr/local/bin`)
+
+    ```
+    ...
+    start | stop | status)
+	sudo systemctl $1 \
+            ...
+            # add the line below
+            data_collector.service
+        ;;
+    log)
+        ...
+        # add the line below
+        sudo journalctl -x --no-pager -u data_collector.service
+        ;;
+    ```
+
+1. Restart BerryNet
+
+    ```
+    $ berrynet-manager stop
+    $ berrynet-manager start
+    ```
