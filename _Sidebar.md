@@ -4,6 +4,8 @@
 
 [[Configuration]]
 
+[[Design Concepts]]
+
 # BerryNet Clients
 
 [[Dashboard]]
