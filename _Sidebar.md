@@ -24,6 +24,8 @@
 
 [[Darknet]]
 
+[[Movidius]]
+
 [[Caffe2]]
 
 [[Caffe]]
