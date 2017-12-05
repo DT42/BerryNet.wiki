@@ -42,7 +42,7 @@ Start to capture video stream from the onboard RPi camera:
 $ mosquitto_pub -h localhost -t berrynet/event/camera -m stream_boardcam_start
 ```
 
-You should see the inference image and text results on the dashboard:
+The dashboard will keep updating the inference image and text results on it:
 
 ![](https://user-images.githubusercontent.com/292790/33605957-5e57336e-d981-11e7-947c-ec89b1ad30eb.png)
 
