@@ -1,4 +1,4 @@
-# Steps
+# Steps for JavaScript Codebase
 
 Here are the steps to install BerryNet on RPi:
 
@@ -18,6 +18,30 @@ Here are the steps to install BerryNet on RPi:
 The installation will take a while.
 
 If the installation is completed successfully, next step is to [configure](https://github.com/DT42/BerryNet/wiki/Configuration) your BerryNet.
+
+---
+# Steps for Python Codebase
+
+1. Get BerryNet source codes
+
+    ```
+    $ git clone https://github.com/DT42/BerryNet.git
+    $ cd BerryNet/berrynet
+    ```
+
+1. Build Python Wheel package
+
+    ```
+    $ python3 setup.py bdist_wheel
+    ```
+
+1. Install Wheel
+
+    ```
+    $ pip3 install dist/berrynet-<version>-py3-none-any.whl
+    ```
+
+    Note: Example clients are also included.
 
 ---
 # Meet Troubles
