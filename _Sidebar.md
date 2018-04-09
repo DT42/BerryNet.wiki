@@ -8,6 +8,8 @@
 
 [[Hello World]]
 
+[[BerryNet on Docker]]
+
 # BerryNet Clients
 
 [[Dashboard]]
