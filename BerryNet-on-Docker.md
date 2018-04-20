@@ -20,6 +20,8 @@ docker exec -i -t <instance ID> /bin/bash
 
 ## Install BerryNet inside the docker
 
+ Please note that all the following steps are inside the docker. Not on your host.
+
 1. We need to install the necessary Debian packages for ./configure first.
 
   ```
