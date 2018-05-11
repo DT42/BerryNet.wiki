@@ -19,7 +19,7 @@ The installation will take a while.
 
 If the installation is completed successfully, next step is to [configure](https://github.com/DT42/BerryNet/wiki/Configuration) your BerryNet.
 
----
+
 # Steps for Python Codebase
 
 1. Get BerryNet source codes
@@ -43,7 +43,7 @@ If the installation is completed successfully, next step is to [configure](https
 
     Note: Example clients are also included.
 
----
+
 # Enable BerryNet Repository
 
 Our goal is to push BerryNet SW components into Debian repository as many as possible. Before the process is completed, or some components will not be accepted because of Debian policy violation (e.g. close sourced Movidius SDK), you can install these SW components from [BerryNet repository](https://github.com/DT42/BerryNet-repo).
@@ -58,7 +58,7 @@ Steps to enable BerryNet repository:
     $ sudo apt-get update
     ```
 
----
+
 # Meet Troubles
 
 If the installation fails, you can
