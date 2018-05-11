@@ -44,6 +44,21 @@ If the installation is completed successfully, next step is to [configure](https
     Note: Example clients are also included.
 
 ---
+# Enable BerryNet Repository
+
+Our goal is to push BerryNet SW components into Debian repository as many as possible. Before the process is completed, or some components will not be accepted because of Debian policy violation (e.g. close sourced Movidius SDK), you can install these SW components from [BerryNet repository](https://github.com/DT42/BerryNet-repo).
+
+Steps to enable BerryNet repository:
+
+1. Add repository source config
+
+    ```
+    $ sudo cat "deb [arch=armhf] https://raw.githubusercontent.com/DT42/BerryNet-repo/master stretch main" > /etc/apt/sources.list.d/berrynet.list
+    $ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys A3211A87D7ACFE23
+    $ sudo apt-get update
+    ```
+
+---
 # Meet Troubles
 
 If the installation fails, you can
