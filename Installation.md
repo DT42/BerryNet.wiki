@@ -1,4 +1,67 @@
-# Steps for JavaScript Codebase
+There are two ways to install BerryNet:
+
+1. Install from pre-built image
+1. Install from source
+
+# Install From Pre-Built Image
+
+1. Download image from release note.
+1. Write image to SD card
+
+    ```
+    host $ dd bs=4M if=<berrynet-image> of=/dev/<sdcard-devnote> status=progress
+    ```
+
+1. (Optional) Setup Wifi
+
+    Edit Wifi configuration
+
+    ```
+    host $ sudo vim /media/<user>/<fs-partition>/etc/wpa_supplicant/wpa_supplicant.conf
+    ```
+
+    and add your Wifi AP information
+
+    ```
+    network={
+        ssid="<ap-name>"
+        psk="<ap-password>"
+        key_mgmt=WPA-PSK
+    }
+    ```
+
+1. Boot RPi3 with the SD card, and login.
+1. Resize filesystem size manually
+
+    Launch `raspi-config`
+
+    ```
+    rpi $ sudo raspi-config
+    ```
+
+    and choose "Advanced Options" -> "Expend Filesystem".
+
+1. Reboot RPi3 and login again.
+1. BerryNet is ready to go now.
+1. (Optional) Restart `mongodb` service if broker keeps restarting
+
+    If there is `MongoError: failed to connect to server` in log:
+
+    ```
+    rpi $ berrynet-manager log | grep MongoError
+    ```
+
+    Please stop BerryNet, restart mongodb, and start BerryNet again, then this issue will disappear.
+
+    ```
+    rpi $ berrynet-manager stop
+    rpi $ sudo service mongodb restart
+    rpi $ berrynet-manager start
+    ```
+
+# Install From Source
+
+## Steps for JavaScript Codebase
 
 Here are the steps to install BerryNet on RPi:
 
@@ -20,7 +83,7 @@ The installation will take a while.
 If the installation is completed successfully, next step is to [configure](https://github.com/DT42/BerryNet/wiki/Configuration) your BerryNet.
 
 
-# Steps for Python Codebase
+## Steps for Python Codebase
 
 1. Get BerryNet source codes
 
@@ -48,7 +111,7 @@ If the installation is completed successfully, next step is to [configure](https
 
 Our goal is to push BerryNet SW components into Debian repository as many as possible. Before the process is completed, or some components will not be accepted because of Debian policy violation (e.g. close sourced Movidius SDK), you can install these SW components from [BerryNet repository](https://github.com/DT42/BerryNet-repo).
 
-Steps to enable BerryNet repository:
+Steps to enable BerryNet repository (included in JS installation script):
 
 1. Add repository source config
 
