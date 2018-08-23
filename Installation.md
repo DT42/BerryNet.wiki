@@ -5,7 +5,7 @@ There are two ways to install BerryNet:
 
 # Install From Pre-Built Image
 
-1. Download image from release note.
+1. Download the latest image from [release note](https://github.com/DT42/BerryNet/releases).
 1. Write image to SD card
 
     ```
