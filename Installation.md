@@ -13,7 +13,8 @@ If the reference command listed below starts with `host`, it means you should do
     ```
     host $ md5sum berrynet-$VERSION.img
     ```
-Note: the image size is quite big (>6G), please make sure you have stable internet connection and be patient :).
+    
+    Note: the image size is quite big (>6G), please make sure you have stable internet connection and be patient :).
 
 1. Write image to SD card
 
@@ -21,7 +22,7 @@ Note: the image size is quite big (>6G), please make sure you have stable intern
     host $ dd bs=4M if=<berrynet-image> of=/dev/<sdcard-devnote> status=progress
     ```
 
-1. (Optional) Setup Wifi
+1. (Optional) Setup Wifi, do this if you plan to use Wifi to send out inference results or if you plan check the dashboard from another machine instead of connecting the monitor directly to Raspberry Pi.
 
     Edit Wifi configuration
 
