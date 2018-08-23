@@ -3,6 +3,8 @@ There are two ways to install BerryNet:
 1. Install from pre-built image
 1. Install from source
 
+If the reference command listed below starts with `host`, it means you should do it on the host machine (a Linux PC is preferred). If it starts with `rpi`, it means you should do it on Raspberry Pi.
+
 # Install From Pre-Built Image
 
 1. Download the latest image from [release note](https://github.com/DT42/BerryNet/releases). After download finishes, check the md5sum of the image and compare it with [berrynet-$VERSION.md5sum](https://github.com/DT42/BerryNet/releases).
