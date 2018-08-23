@@ -9,6 +9,8 @@ If the reference command listed below starts with `host`, it means you should do
 
 1. Download the latest image from [release note](https://github.com/DT42/BerryNet/releases). After download finishes, check the md5sum of the image and compare it with [berrynet-$VERSION.md5sum](https://github.com/DT42/BerryNet/releases).
 
+Note: the image size is quite big (>6G), please make sure you have stable internet connection and be patient :).
+
     ```
     host $ md5sum berrynet-$VERSION.img
     ```
