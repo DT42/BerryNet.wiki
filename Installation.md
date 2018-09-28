@@ -9,8 +9,10 @@ If the reference command listed below starts with `host`, it means you should do
 
 1. Download the [latest image](https://s3.amazonaws.com/berrynet/images/berrynet-2.3.0.img). To check the integrity of the downloaded image, you can check the md5sum of the image and compare it with the [checksum file](https://s3.amazonaws.com/berrynet/images/berrynet-2.3.0.md5sum).
 
+    Assuming that the image is saved to `/home/DT42/Downloads/` directory.
+
     ```
-    host $ md5sum berrynet-2.3.0.img
+    host $ md5sum /home/DT42/Downloads/berrynet-2.3.0.img
     60482eab1245a898fabbaf960475a4ec  berrynet-2.3.0.img
     ```
     
@@ -21,8 +23,10 @@ If the reference command listed below starts with `host`, it means you should do
 
 1. Write image to SD card
 
+    Assuming that the inserted SD card is represented as `/dev/sdb` on system. (If you see other similar device notes like `/dev/sdb{1,2}`, you can ignore them without causing any problem.)
+
     ```
-    host $ dd bs=4M if=<berrynet-image> of=/dev/<sdcard-devnote> status=progress
+    host $ dd bs=4M if=/home/DT42/Downloads/berrynet-2.3.0.img of=/dev/sdb status=progress
     ```
 
 1. (Optional) Setup Wifi, do this if you plan to use Wifi to send out inference results or if you plan check the dashboard from another machine instead of connecting the monitor directly to Raspberry Pi.
