@@ -23,7 +23,7 @@ If the reference command listed below starts with `host`, it means you should do
 
 1. Write image to SD card
 
-    Assuming that the inserted SD card is represented as `/dev/sdb` on system. (If you see other similar device notes like `/dev/sdb{1,2}`, you can ignore them without causing any problem.)
+    Assuming that the inserted SD card is represented as `/dev/sdb` on system. (If you see other similar device notes like `/dev/sdb1` or `/dev/sdb2`, you can ignore them without causing any problem.)
 
     ```
     host $ dd bs=4M if=/home/DT42/Downloads/berrynet-2.3.0.img of=/dev/sdb status=progress
