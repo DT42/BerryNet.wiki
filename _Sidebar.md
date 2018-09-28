@@ -1,12 +1,10 @@
-# Basics
+# Tutorials
+
+[[Hello World]]
 
 [[Installation]]
 
 [[Configuration]]
-
-# Tutorials
-
-[[Hello World]]
 
 [[BerryNet on Docker]]
 
