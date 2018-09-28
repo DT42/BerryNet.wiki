@@ -7,11 +7,12 @@ If the reference command listed below starts with `host`, it means you should do
 
 # Install From Pre-Built Image
 
-1. Download the [latest image](https://s3.amazonaws.com/berrynet/images/berrynet-2.3.0.img). After download finishes, check the md5sum of the image and compare it with the [checksum file](https://s3.amazonaws.com/berrynet/images/berrynet-2.3.0.md5sum). You can get older releases from [prior release notes](https://github.com/DT42/BerryNet/releases)
+1. Download the [latest image](https://s3.amazonaws.com/berrynet/images/berrynet-2.3.0.img). To check the integrity of the downloaded image, you can check the md5sum of the image and compare it with the [checksum file](https://s3.amazonaws.com/berrynet/images/berrynet-2.3.0.md5sum). You can get older releases from [prior release notes](https://github.com/DT42/BerryNet/releases)
 
 
     ```
     host $ md5sum berrynet-2.3.0.img
+    60482eab1245a898fabbaf960475a4ec  berrynet-2.3.0.img
     ```
     
     Note: the image size is quite big (>6G), please make sure you have stable internet connection and be patient :).
