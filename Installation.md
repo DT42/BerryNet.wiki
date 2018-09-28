@@ -48,6 +48,12 @@ If the reference command listed below starts with `host`, it means you should do
     ```
 
 1. Boot RPi3 with the SD card, and login.
+
+    1. Connect keyboard, mouse, and monitor to RPi3.
+    1. Insert SD card to RPi3.
+    1. Connect camera to RPi3.
+    1. Connect power adapter to RPi3.
+
 1. Resize filesystem size manually
 
     Launch `raspi-config`
