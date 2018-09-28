@@ -1,6 +1,6 @@
 There are two ways to install BerryNet:
 
-1. Install from pre-built image
+1. Install from pre-built image (suggested for new comer)
 1. Install from source
 
 If the reference command listed below starts with `host`, it means you should do it on the host machine (a Linux PC is preferred). If it starts with `rpi`, it means you should do it on Raspberry Pi.
