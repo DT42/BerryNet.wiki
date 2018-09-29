@@ -24,3 +24,7 @@ Follow the [quick start guide](https://codelabs.developers.google.com/codelabs/w
 1. Create a "product" (the concept is like a project, we will use it for personal usage).
 1. Get access token from Nest cloud service.
 1. Get snapshot URL with the access token Nest cloud service.
+
+# PiCamera
+
+[How to verify PiCamera HW](https://projects.raspberrypi.org/en/projects/getting-started-with-picamera/5)
