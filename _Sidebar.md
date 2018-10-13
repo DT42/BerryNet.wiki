@@ -18,6 +18,8 @@
 
 [[LINE Client]]
 
+[[Email]]
+
 # BerryNet Engines
 
 [[TensorFlow]]
