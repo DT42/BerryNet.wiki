@@ -2,7 +2,7 @@
 
 BerryNet LINE client helps send the texts and images of the inference results to your mobile LINE app. So you can receive instant notifications no matter where you are with Internet connection.
 
-<img src="https://user-images.githubusercontent.com/292790/46901080-83427680-cedf-11e8-803a-4b9ed8a23e42.png" alt="LINE agent example" width=20%>
+<img src="https://user-images.githubusercontent.com/292790/46901080-83427680-cedf-11e8-803a-4b9ed8a23e42.png" alt="LINE agent example" width=30%>
 
 # Steps to setup LINE mobile app
 
