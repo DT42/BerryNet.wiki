@@ -16,7 +16,7 @@
 
 [[Data Collector]]
 
-[[LINE Agent]]
+[[LINE Client]]
 
 # BerryNet Engines
 
