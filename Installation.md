@@ -139,8 +139,7 @@ Steps to enable BerryNet repository (included in JS installation script):
 1. Add repository source config
 
     ```
-    $ sudo cat "deb [arch=armhf] https://raw.githubusercontent.com/DT42/BerryNet-repo/master stretch main" > /etc/apt/sources.list.d/berrynet.list
-    $ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys A3211A87D7ACFE23
+    $ sudo cat "deb https://raw.githubusercontent.com/DT42/BerryNet-repo/master stretch/" > /etc/apt/sources.list.d/berrynet.list
     $ sudo apt-get update
     ```
 
