@@ -1,11 +1,14 @@
-There are two ways to install BerryNet:
+There are three ways to install BerryNet:
 
 1. Install from pre-built image (suggested for new comer)
+1. Install from pre-built packages (suggested for new comer)
 1. Install from source
 
 If the reference command listed below starts with `host`, it means you should do it on the host machine (a Linux PC is preferred). If it starts with `rpi`, it means you should do it on Raspberry Pi.
 
 # Install From Pre-Built Image
+
+Note: Pre-built image is for BerryNet v2 (JavaScript codebase). We are creating the v3 image to support both Python and Javascript codebases.
 
 1. Download the [latest image](https://s3.amazonaws.com/berrynet/images/berrynet-2.3.0.img). To check the integrity of the downloaded image, you can check the md5sum of the image and compare it with the [checksum file](https://s3.amazonaws.com/berrynet/images/berrynet-2.3.0.md5sum).
 
@@ -82,6 +85,17 @@ If the reference command listed below starts with `host`, it means you should do
     rpi $ berrynet-manager start
     ```
 
+# Install From Pre-Built Packages (suggested for new comer)
+
+Note: Debian package support is available for Python codebase. We are fixing the JavaScript codebase compatibility issue in BerryNet v3, and creating the JavaScript client package.
+
+1. [Enable BerryNet repository](#enable-berrynet-repository)
+1. Install the BerryNet meta package
+
+    ```
+    $ sudo apt install berrynet
+    ```  
+
 # Install From Source
 
 ## Steps for JavaScript Codebase
@@ -134,15 +148,7 @@ If the installation is completed successfully, next step is to [configure](https
 
 Our goal is to push BerryNet SW components into Debian repository as many as possible. Before the process is completed, or some components will not be accepted because of Debian policy violation (e.g. close sourced Movidius SDK), you can install these SW components from [BerryNet repository](https://github.com/DT42/BerryNet-repo).
 
-Steps to enable BerryNet repository (included in JS installation script):
-
-1. Add repository source config
-
-    ```
-    $ sudo cat "deb https://raw.githubusercontent.com/DT42/BerryNet-repo/master stretch/" > /etc/apt/sources.list.d/berrynet.list
-    $ sudo apt-get update
-    ```
-
+BerryNet repository will be set automatically in the installation process. To configure BerryNet repository manually, please refer to [BerryNet repository](https://github.com/DT42/BerryNet-repo).
 
 # Meet Troubles
 
@@ -157,6 +163,4 @@ and we will try our best to check it.
 ---
 # In The Future
 
-We are packaging BerryNet and its dependencies to be Debian packages. The long-term goal is that user only needs to execute 
-
-    $ sudo apt install berrynet
+We are packaging BerryNet and its dependencies to be Debian packages. The long-term goal is to make all the packages followed Debian policy can be available in Debian by default.
