@@ -156,7 +156,7 @@ If the installation fails, you can
 
 1. Check is it an [known issue](https://github.com/DT42/BerryNet/issues)
 1. [Create an issue report](https://github.com/DT42/BerryNet/issues/new)
-1. Share the problem with the [community](https://github.com/DT42/BerryNet/wiki/Troubleshooting)
+1. Share the problem with the [community](https://github.com/DT42/BerryNet/wiki/Troubleshooting-And-Questions)
 
 and we will try our best to check it.
 
