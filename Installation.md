@@ -1,14 +1,13 @@
 There are three ways to install BerryNet:
 
-1. Install from pre-built image (suggested for new comer)
-1. Install from pre-built packages (suggested for new comer)
+1. Install from pre-built image
 1. Install from source
 
 If the reference command listed below starts with `host`, it means you should do it on the host machine (a Linux PC is preferred). If it starts with `rpi`, it means you should do it on Raspberry Pi.
 
 # Install From Pre-Built Image
 
-Note: Pre-built image is for BerryNet v2 (JavaScript codebase). We are creating the v3 image to support both Python and Javascript codebases.
+Note: Pre-built image is for BerryNet v2 (JavaScript codebase). We are creating the v3 image to support both Python and JavaScript codebases.
 
 1. Download the [latest image](https://s3.amazonaws.com/berrynet/images/berrynet-2.3.0.img). To check the integrity of the downloaded image, you can check the md5sum of the image and compare it with the [checksum file](https://s3.amazonaws.com/berrynet/images/berrynet-2.3.0.md5sum).
 
@@ -85,63 +84,26 @@ Note: Pre-built image is for BerryNet v2 (JavaScript codebase). We are creating 
     rpi $ berrynet-manager start
     ```
 
-# Install From Pre-Built Packages (suggested for new comer)
-
-Note: Debian package support is available for Python codebase. We are fixing the JavaScript codebase compatibility issue in BerryNet v3, and creating the JavaScript client package.
-
-1. [Enable BerryNet repository](#enable-berrynet-repository)
-1. Install the BerryNet meta package
-
-    ```
-    $ sudo apt install berrynet
-    ```  
-
 # Install From Source
-
-## Steps for JavaScript Codebase
 
 Here are the steps to install BerryNet on RPi:
 
 1. Get BerryNet source codes
 
     ```
-    $ git clone https://github.com/DT42/BerryNet.git
-    $ cd BerryNet
+    rpi $ git clone https://github.com/DT42/BerryNet.git
+    rpi $ cd BerryNet
     ```
 
 1. Execute installation script
 
     ```
-    $ ./configure
+    rpi $ ./configure
     ```
 
 The installation will take a while.
 
 If the installation is completed successfully, next step is to [configure](https://github.com/DT42/BerryNet/wiki/Configuration) your BerryNet.
-
-
-## Steps for Python Codebase
-
-1. Get BerryNet source codes
-
-    ```
-    $ git clone https://github.com/DT42/BerryNet.git
-    $ cd BerryNet/berrynet
-    ```
-
-1. Build Python Wheel package
-
-    ```
-    $ python3 setup.py bdist_wheel
-    ```
-
-1. Install Wheel
-
-    ```
-    $ pip3 install dist/berrynet-<version>-py3-none-any.whl
-    ```
-
-    Note: Example clients are also included.
 
 
 # Enable BerryNet Repository
@@ -155,7 +117,7 @@ BerryNet repository will be set automatically in the installation process. To co
 If the installation fails, you can
 
 1. Check is it an [known issue](https://github.com/DT42/BerryNet/issues)
-1. [Create an issue report](https://github.com/DT42/BerryNet/issues/new)
+1. [Create an issue report](https://github.com/DT42/BerryNet/issues/new) and attach `<berrynet-dir>/berrynet-install.log`
 1. Share the problem with the [community](https://github.com/DT42/BerryNet/wiki/Troubleshooting-And-Questions)
 
 and we will try our best to check it.
