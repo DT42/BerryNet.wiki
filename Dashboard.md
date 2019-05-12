@@ -1,3 +1,5 @@
+**IMPORTANT: This page is being updated and the content might not be 100% correct.**
+
 Dashboard is the place for displaying BerryNet's status, and the default dashboard is [Freeboard](https://freeboard.io/) which is a browser-based dashboard.
 
 # Open Dashboard on your computer
@@ -44,6 +46,24 @@ Open browser and enter the URL:
 
 The default dashboard configuration file will be loaded.
 
+# Open Dashboard with default configuration
+
+If you want to open Freeboard with a configuration directly instead of clicking "LOAD FREEBOARD", here are the steps
+
+1. Rename your config file to `dashboard.json`
+
+    ```
+    rpi $ mv <your-freeboard-config> dashboard.json
+    ```
+
+1. Copy `dashboard.json` to `/usr/lib/berrynet/dashboard/www/freeboard/`
+
+    ```
+    rpi $ sudo cp dashboard.json /usr/lib/berrynet/dashboard/www/freeboard/
+    ```
+
+1. Open browser with the URL: `http://localhost:8080/index.html#source=dashboard.json`
+    * If you open browser on your computer, remember to change `localhost` to RPi's IP address.
 
 # Frequent Questions
 
