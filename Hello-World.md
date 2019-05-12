@@ -11,24 +11,24 @@ In this tutorial, we will use these HWs:
 
 # Setup
 
-After followed the steps in [[Installation]] and [[Configuration]], your RPi3 should be ready to run BerryNet.
+After followed the steps in [[Installation]], your RPi3 should be ready to run BerryNet.
 
 # Run BerryNet as Surveillance Application
 
 ## Launch BerryNet
 
-Let's start BerryNet and check its working status
+BerryNet starts an example detection application by default:
 
 ```
-$ berrynet-manager start
-$ berrynet-manager status
+$ sudo supervisorctl status all
+camera                           RUNNING   pid 12804, uptime 0:12:08
+darknet-service                  RUNNING   pid 12800, uptime 0:12:11
+freeboard                        RUNNING   pid 11981, uptime 0:20:46
 ```
 
-All the services' status should be "active (running)":
+All the services' status should be "RUNNING":
 
-![](https://user-images.githubusercontent.com/292790/33604650-572b71b8-d97c-11e7-883c-ac3b217a526e.png)
-
-Now BerryNet is ready to connect with clients.
+![](https://user-images.githubusercontent.com/292790/57577657-bddcb380-74ae-11e9-948c-7b09130a2b6f.png)
 
 ## Launch Dashboard Client
 
