@@ -1,3 +1,5 @@
+**IMPORTANT: This page is being updated and the content might not be 100% correct.**
+
 # Enable Data Collector
 
 Data collector is useful if you want to store the snapshot and inference results for data analysis.
