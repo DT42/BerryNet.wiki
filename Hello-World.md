@@ -32,7 +32,10 @@ All the services' status should be "RUNNING":
 
 ## Launch Dashboard Client
 
-Please refer to the [open dashboard on your computer](https://github.com/DT42/BerryNet/wiki/Dashboard#open-dashboard-on-your-computer) section in the [[Dashboard]] document for the details.
+We will see the detection result on Freeboard by following the [steps 
+in README](https://github.com/DT42/BerryNet#dashboard-freeboard).
+
+If you are interested in more details, please refer to the [open dashboard on your computer](https://github.com/DT42/BerryNet/wiki/Dashboard#open-dashboard-on-your-computer) section in the [[Dashboard]] document.
 
 ## Launch Camera Client
 
