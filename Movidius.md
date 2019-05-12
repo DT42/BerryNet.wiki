@@ -1,3 +1,5 @@
+**IMPORTANT: This page is being updated and the content might not be 100% correct.**
+
 [Movidius neural compute stick](https://software.intel.com/en-us/neural-compute-stick) (NCS) is an USB device containing Myriad 2, the DLA (Deep Learning Accelerator) chip.
 
 ![](https://user-images.githubusercontent.com/292790/45946533-bce03a00-c023-11e8-8745-40b787dddd8d.jpg)
