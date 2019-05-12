@@ -31,7 +31,7 @@ Please refer to the [open dashboard on your computer](https://github.com/DT42/Be
 
 ## Launch Camera Client
 
-Camera client is started automatically after booted, so RPi camera or USB camera will keep capturing frame in FPS=0.3 in background.
+Camera client is started automatically after booted, so RPi camera or USB camera will keep capturing frame in FPS 0.3 in background.
 
 The dashboard will keep updating the inference image and text results on it:
 
