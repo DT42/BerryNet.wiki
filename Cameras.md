@@ -1,3 +1,5 @@
+**IMPORTANT: This page is being updated and the content might not be 100% correct.**
+
 # Setup General Purpose IP Camera
 
 Steps to connect your IP camera to BerryNet:
