@@ -27,8 +27,6 @@ All the services' status should be "RUNNING".
 
 We will see the detection result on Freeboard by following [the steps](https://github.com/DT42/BerryNet#dashboard-freeboard) in README.
 
-Please refer to the [open dashboard on your computer](https://github.com/DT42/BerryNet/wiki/Dashboard#open-dashboard-on-your-computer) section in the [[Dashboard]] document for more details.
-
 ## Launch Camera Client
 
 Camera client is started automatically after booted, so RPi camera or USB camera will keep capturing frame in FPS 0.3 in background.
@@ -36,10 +34,6 @@ Camera client is started automatically after booted, so RPi camera or USB camera
 The dashboard will keep updating the inference image and text results on it:
 
 ![](https://user-images.githubusercontent.com/292790/33605957-5e57336e-d981-11e7-947c-ec89b1ad30eb.png)
-
-To send testing images manually instead of using camera stream, please refer to the [Camera Client Configuration](https://github.com/DT42/BerryNet#camera-client) in README.
-
-Please refer to the [[Cameras]] document for more details.
 
 ## Next
 
@@ -49,6 +43,11 @@ To stop the system, you can execute
 $ sudo supervisorcal stop all
 ```
 
-If you want to do some data analysis, you can also enable [[Data Collector]] to collect the inference results.
+If you want to
+
+* Do some data analysis, you can also enable [[Data Collector]] to collect the inference results.
+* Know more about Freeboard, please refer to the [open dashboard on your computer](https://github.com/DT42/BerryNet/wiki/Dashboard#open-dashboard-on-your-computer) section in the [[Dashboard]] document.
+* Send testing images manually instead of using camera stream, please refer to the [Camera Client Configuration](https://github.com/DT42/BerryNet#camera-client) in README.
+* Know more about camera client, please refer to the [[Cameras]] document for more details.
 
 Hoping that this starting point can help you create your own interesting project!
