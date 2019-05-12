@@ -19,35 +19,25 @@ After followed the steps in [[Installation]], your RPi3 should be ready to run B
 
 BerryNet starts an example detection application by default:
 
-```
-$ sudo supervisorctl status all
-camera                           RUNNING   pid 12804, uptime 0:12:08
-darknet-service                  RUNNING   pid 12800, uptime 0:12:11
-freeboard                        RUNNING   pid 11981, uptime 0:20:46
-```
-
-All the services' status should be "RUNNING":
-
 ![](https://user-images.githubusercontent.com/292790/57577657-bddcb380-74ae-11e9-948c-7b09130a2b6f.png)
+
+All the services' status should be "RUNNING".
 
 ## Launch Dashboard Client
 
-We will see the detection result on Freeboard by following the [steps 
-in README](https://github.com/DT42/BerryNet#dashboard-freeboard).
+We will see the detection result on Freeboard by following [the steps](https://github.com/DT42/BerryNet#dashboard-freeboard) in README.
 
-If you are interested in more details, please refer to the [open dashboard on your computer](https://github.com/DT42/BerryNet/wiki/Dashboard#open-dashboard-on-your-computer) section in the [[Dashboard]] document.
+Please refer to the [open dashboard on your computer](https://github.com/DT42/BerryNet/wiki/Dashboard#open-dashboard-on-your-computer) section in the [[Dashboard]] document for more details.
 
 ## Launch Camera Client
 
-Start to capture video stream from the onboard RPi camera:
-
-```
-$ mosquitto_pub -h localhost -t berrynet/event/camera -m stream_boardcam_start
-```
+Camera client is started automatically after booted, so RPi camera or USB camera will keep capturing frame in FPS=0.3 in background.
 
 The dashboard will keep updating the inference image and text results on it:
 
 ![](https://user-images.githubusercontent.com/292790/33605957-5e57336e-d981-11e7-947c-ec89b1ad30eb.png)
+
+To send testing images manually instead of using camera stream, please refer to the [Camera Client Configuration](https://github.com/DT42/BerryNet#camera-client) in README.
 
 Please refer to the [[Cameras]] document for more details.
 
@@ -56,7 +46,7 @@ Please refer to the [[Cameras]] document for more details.
 To stop the system, you can execute
 
 ```
-$ berrynet-manager stop
+$ sudo supervisorcal stop all
 ```
 
 If you want to do some data analysis, you can also enable [[Data Collector]] to collect the inference results.
