@@ -7,6 +7,8 @@ If the reference command listed below starts with `host`, it means you should do
 
 # Install From Pre-Built Image
 
+**IMPORTANT: We find an installation issue in the latest installation image. Please install from source before the issue is fixed, thank you.**
+
 Note: Pre-built image is for BerryNet v2 (JavaScript codebase). We are creating the v3 image to support both Python and JavaScript codebases.
 
 1. Download the [latest image](https://s3.amazonaws.com/berrynet/images/berrynet-2.3.0.img). To check the integrity of the downloaded image, you can check the md5sum of the image and compare it with the [checksum file](https://s3.amazonaws.com/berrynet/images/berrynet-2.3.0.md5sum).
