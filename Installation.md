@@ -88,6 +88,8 @@ Note: Pre-built image is for BerryNet v2 (JavaScript codebase). We are creating 
 
 # Install From Source
 
+Before BerryNet installation, please creating a system SD card by following the [RPi official installation guide](https://www.raspberrypi.org/downloads/raspbian/).
+
 Here are the steps to install BerryNet on RPi:
 
 1. Get BerryNet source codes
