@@ -18,7 +18,48 @@ If you install BerryNet from source, please configure RPi by the steps:
 
 1. Enable RPi camera
 
-    * Choose `5 Interfacing Options` -> `P1 Camera` -> `Yes`
+    ```
+    5 Interfacing Options
+    `-- P1 Camera
+        `-- Yes
+    ```
+
+1. Enable GL Driver
+
+    ```
+    7 Advanced Options
+    `-- A7 GL Driver
+        `-- G2 GL (Fake KMS)
+    ```
+
+1. (Optional) Enable SSH
+
+    ```
+    5 Interfacing Options
+    `-- P2 SSH
+        `-- Yes
+    ```
+
+1. (Optional) Change locale from UK to US
+
+    ```
+    4 Localisation Options
+    `-- I1 Change Locale
+        `-- Cancel en_GB.UTF-8 and select en_US.UTF-8
+            `-- Choose en_US.UTF-8 as default locale
+    ```
+
+1. (Optional) Change keyboard layout from UK to US
+
+    ```
+    4 Localisation Options
+    `-- I3 Change Keyboard Layout
+        `-- Generic 105-key (Intl) PC
+            `-- English (US)
+                `-- The default for the keyboard layout
+                    `-- No compose key
+                        `-- No X server termination hotkey
+    ```
 
 # For BerryNet v2
 
