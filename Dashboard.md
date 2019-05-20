@@ -1,10 +1,10 @@
 Dashboard is the place for displaying BerryNet's status, and the default dashboard is [Freeboard](https://freeboard.io/) which is a browser-based dashboard.
 
-# Open Dashboard on Your Computer
+# Open Dashboard on RPi3 with Touchscreen
 
 Open browser and enter the URL:
 
-    http://<gateway-ip>/berrynet-dashboard
+    http://localhost/berrynet-dashboard
 
 Your screen will look like
 
@@ -20,17 +20,23 @@ If your BerryNet is running the default detection engine, you can click `LOAD FR
 
 Now your dashboard is ready to receive the inference results from BerryNet.
 
-# Open Dashboard on RPi3 with touchscreen
+# Open Dashboard on Your Computer
 
 Open browser and enter the URL:
 
-    http://localhost/berrynet-dashboard
+    http://<gateway-ip>/berrynet-dashboard
 
 Your screen will look like
 
 ![](https://user-images.githubusercontent.com/292790/58022461-14499200-7b40-11e9-8ec9-a4ce4adb3397.png) 
 
 For the steps to load configuration, please refer to [this section](#open-dashboard-on-your-computer) above.
+
+The only difference is that you need to change the `MQTT SERVER` of data source from `localhost` to RPi's IP (gateway IP). Click `Detection Result`
+
+![](https://user-images.githubusercontent.com/292790/58029129-8a54f580-7b4e-11e9-8567-d23630c3c712.png)
+
+and you can save the new configuration by clicking `SAVE FREEBOARD`.
 
 # Frequent Questions
 
