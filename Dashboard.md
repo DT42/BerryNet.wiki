@@ -24,7 +24,7 @@ Now your dashboard is ready to receive the inference results from BerryNet.
 
 Open browser and enter the URL:
 
-    http://<gateway-ip>/berrynet-dashboard
+    http://<rpi-ip>/berrynet-dashboard
 
 Your screen will look like
 
