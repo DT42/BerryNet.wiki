@@ -19,7 +19,7 @@ After followed the steps in [[Installation]], your RPi3 should be ready to run B
 
 BerryNet starts an example detection application by default:
 
-![](https://user-images.githubusercontent.com/292790/57577657-bddcb380-74ae-11e9-948c-7b09130a2b6f.png)
+![](https://user-images.githubusercontent.com/292790/58014642-e1959e80-7b2b-11e9-9a3b-6e457a561bff.png)
 
 All the services' status should be "RUNNING".
 
