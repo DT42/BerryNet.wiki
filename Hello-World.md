@@ -33,7 +33,7 @@ Camera client is started automatically after booted, so RPi camera or USB camera
 
 The dashboard will keep updating the inference image and text results on it:
 
-![](https://user-images.githubusercontent.com/292790/33605957-5e57336e-d981-11e7-947c-ec89b1ad30eb.png)
+![](https://user-images.githubusercontent.com/292790/58022834-e87adc00-7b40-11e9-97ce-be1606f91480.png)
 
 ## Next
 
