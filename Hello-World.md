@@ -29,7 +29,7 @@ We will see the detection result on Freeboard by following [the steps](https://g
 
 ## Launch Camera Client
 
-Camera client is started automatically after booted, so RPi camera or USB camera will keep capturing frame in FPS 0.5 in background.
+Camera client is started automatically after booted, so RPi camera or USB camera will keep capturing frame in FPS 0.3 in background.
 
 The dashboard will keep updating the inference image and text results on it:
 
