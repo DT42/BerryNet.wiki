@@ -3,53 +3,33 @@ There are three ways to install BerryNet:
 1. Install from pre-built image
 1. Install from source
 
-If the reference command listed below starts with `host`, it means you should do it on the host machine (a Linux PC is preferred). If it starts with `rpi`, it means you should do it on Raspberry Pi.
+If the reference command listed below starts with
+
+* `host`: it means you should do it on the host machine (a Linux PC is preferred). 
+* `rpi`: it means you should do it on Raspberry Pi.
 
 # Install From Pre-Built Image
 
-**IMPORTANT: We find an installation issue in the latest installation image. Please install from source before the issue is fixed, thank you.**
-
-Note: Pre-built image is for BerryNet v2 (JavaScript codebase). We are creating the v3 image to support both Python and JavaScript codebases.
-
-1. Download the [latest image](https://s3.amazonaws.com/berrynet/images/berrynet-2.3.0.img). To check the integrity of the downloaded image, you can check the md5sum of the image and compare it with the [checksum file](https://s3.amazonaws.com/berrynet/images/berrynet-2.3.0.md5sum).
+1. Download the [latest image](https://s3.amazonaws.com/berrynet/images/2019-05-24-raspbian-stretch-berrynet.zip). To check the integrity of the downloaded image, you can check the md5sum of the image and compare it with the [checksum file](https://s3.amazonaws.com/berrynet/images/2019-05-24-raspbian-stretch-berrynet.md5sum).
 
     Assuming that the image is saved to `/home/DT42/Downloads/` directory.
 
     ```
-    host $ md5sum /home/DT42/Downloads/berrynet-2.3.0.img
-    60482eab1245a898fabbaf960475a4ec  berrynet-2.3.0.img
+    host $ md5sum /home/DT42/Downloads/2019-05-24-raspbian-stretch-berrynet.zip
+    2f9c281ca2041e362957b52a6fc481a9  2019-05-24-raspbian-stretch-berrynet.zip
     ```
     
-    Note:
-
-      1. The image size is quite big (>6G), please make sure you have stable internet connection and be patient :).
-      1. You can get older releases from [prior release notes](https://github.com/DT42/BerryNet/releases)
+    You can get older releases from [prior release notes](https://github.com/DT42/BerryNet/releases)
 
 1. Write image to SD card
 
     Assuming that the inserted SD card is represented as `/dev/sdb` on system. (If you see other similar device notes like `/dev/sdb1` or `/dev/sdb2`, you can ignore them without causing any problem.)
 
     ```
-    host $ sudo dd bs=4M if=/home/DT42/Downloads/berrynet-2.3.0.img of=/dev/sdb status=progress
+    host $ unzip -p 2019-05-24-raspbian-stretch-berrynet.zip | sudo dd of=/dev/sdb bs=4M conv=fsync status=progress
     ```
 
-1. (Optional. you can do this step now, or later after installation is completed) Setup Wifi, do this if you plan to use Wifi to send out inference results or if you plan check the dashboard from another machine instead of connecting the monitor directly to Raspberry Pi.
-
-    Edit Wifi configuration
-
-    ```
-    host $ sudo vim /media/<user>/<fs-partition>/etc/wpa_supplicant/wpa_supplicant.conf
-    ```
-
-    and add your Wifi AP information
-
-    ```
-    network={
-        ssid="<ap-name>"
-        psk="<ap-password>"
-        key_mgmt=WPA-PSK
-    }
-    ```
+    Your SD card size has to be >= **8GB**.
 
 1. Boot RPi3 with the SD card, and login.
 
@@ -57,8 +37,16 @@ Note: Pre-built image is for BerryNet v2 (JavaScript codebase). We are creating 
     1. Insert SD card to RPi3.
     1. Connect camera to RPi3.
     1. Connect power adapter to RPi3.
+    1. Login, the default user name and password are
 
-1. Resize filesystem size manually
+        * username: `pi`
+        * password: `raspberry`
+
+1. (Optional) Setup Wifi, if you plan to use Wifi to send out inference results or if you plan check the dashboard from another machine instead of connecting the monitor directly to Raspberry Pi.
+
+    Click the network icon at top-right of desktop, and select your country code and Wifi AP.
+
+1. (Optional) Resize filesystem size manually, if your SD card size is > 8GB and want to use its all storage
 
     Launch `raspi-config`
 
@@ -69,22 +57,7 @@ Note: Pre-built image is for BerryNet v2 (JavaScript codebase). We are creating 
     and choose "Advanced Options" -> "Expend Filesystem".
 
 1. Reboot RPi3 and login again.
-1. BerryNet is ready to go now.
-1. (Optional) Restart `mongodb` service if broker keeps restarting
-
-    If there is `MongoError: failed to connect to server` in log:
-
-    ```
-    rpi $ berrynet-manager log | grep MongoError
-    ```
-
-    Please stop BerryNet, restart mongodb, and start BerryNet again, then this issue will disappear.
-
-    ```
-    rpi $ berrynet-manager stop
-    rpi $ sudo service mongodb restart
-    rpi $ berrynet-manager start
-    ```
+1. BerryNet default detection application is running in background after booting.
 
 # Install From Source
 
