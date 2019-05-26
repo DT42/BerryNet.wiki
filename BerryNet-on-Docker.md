@@ -1,4 +1,4 @@
-**IMPORTANT**: This page is being updated and the content might not be 100% correct.
+**IMPORTANT: This page is being updated and the content might not be 100% correct.**
 
 # How to run BerryNet in docker
 
