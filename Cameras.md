@@ -1,25 +1,50 @@
-**IMPORTANT: This page is being updated and the content might not be 100% correct.**
+BerryNet camera client (`bn_camera`) supports three types of input sources
 
-# Setup General Purpose IP Camera
+* Physically connected camera, e.g. USB camera and Pi camera.
+* Internet camera (IP camera) providing RTSP or MJPEG video stream.
+* Single image for development or debugging.
 
-Steps to connect your IP camera to BerryNet:
+We will introduce how to use these different types of input sources below.
 
-1. Get snapshot URL of the IP camera.
+# USB Camera
 
-    The [camera connection database](https://www.ispyconnect.com/sources.aspx) can generate snapshot URL if your IP camera is supported.
+By default, camera client will use physically connected camera as input source:
 
-    The key is that the IP camera supports retrieving snapshots via HTTP. For example, my IP camera provides the interface to retrieve snapshot:
+```
+$ bn_camera
+```
+
+You can use `FPS` parameter to control its image decoding rate:
+
+```
+$ bn_camera --fps 5
+```
+
+# RPi Camera
+
+The usage of RPi camera is the same as USB camera above.
+
+[How to verify PiCamera HW](https://projects.raspberrypi.org/en/projects/getting-started-with-picamera/5)
+
+# IP Camera
+
+Before setting RTSP/MJPEG video stream as input source, I recommend to verify that the video stream can be played by a media player (e.g. VLC media player or Totem movie player).
+
+* If input is RTSP video stream
 
     ```
-    http://<ip-address>/cgi-bin/encoder?USER=<username>&PWD=<password>&Channel=1&SNAPSHOT
+    $ bn_camera --stream-src rtsp://<stream-rtsp-url> [--fps N]
     ```
 
-1. Configure BerryNet
+* If input is MJPEG video stream
 
-    1. Edit `config.ipcameraSnapshot` in `/usr/local/berrynet/config.js`.
-    2. Restart BerryNet.
+    ```
+    $ bn_camera --stream-src http://<stream-mjpeg-url> [--fps N]
+    ```
 
-# Get Nest Camera's Snapshot URL
+To get stream URL of an IP camera, please refer to the user manual of your IP camera, or check the [camera connection database](https://www.ispyconnect.com/sources.aspx).
+
+## Get Nest Camera's Snapshot URL
 
 Follow the [quick start guide](https://codelabs.developers.google.com/codelabs/wwn-api-quickstart/#0) to get snapshot URL. The high-level steps are:
 
@@ -27,6 +52,8 @@ Follow the [quick start guide](https://codelabs.developers.google.com/codelabs/w
 1. Get access token from Nest cloud service.
 1. Get snapshot URL with the access token Nest cloud service.
 
-# PiCamera
+# Single Image (for Development or Debugging)
 
-[How to verify PiCamera HW](https://projects.raspberrypi.org/en/projects/getting-started-with-picamera/5)
+```
+$ bn_camera --mode file --filepath <image-filepath>
+```
