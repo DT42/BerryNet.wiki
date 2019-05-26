@@ -1,37 +1,35 @@
-**IMPORTANT: This page is being updated and the content might not be 100% correct.**
-
 # Enable Data Collector
 
-Data collector is useful if you want to store the snapshot and inference results for data analysis.
+Data collector (`bn_data_collector`) is useful if you want to store the snapshot and inference results for data analysis.
 
 Steps to enable data collector:
 
-1. Set the storage directory path in config.js
+1. Prepare config file including the topic where AI engine will send inference results to:
+
+    For the default detection engine, you can create a `data_collector.json`
 
     ```
-    config.storageDirPath = '<data-storage-dirpath>';
+    {
+        "berrynet/engine/darknet/result": "self.update"
+    }
     ```
 
-1. Modify `berrynet-manager` (in `/usr/local/bin`)
+1. Run data collector:
 
     ```
+    $ bn_data_collector --data-dirpath /tmp/bn-outdir --topic-config data_collector.json
+    ```
+
+1. Check collected results in the indicated directory: 
+
+    Every inference result will be saved to two files:
+
+    * image, w/ or w/o inference result overlay, depending on the output parameter set to AI engine.
+    * text in JSON format, w/o image string in base64 format.
+
+    ```
+    $ ls /tmp/bn-outdir
+    2019-05-26T13:33:52.277898.jpg
+    2019-05-26T13:33:52.277898.json
     ...
-    start | stop | status)
-        sudo systemctl $1 \
-            ...
-            # add the line below
-            data_collector.service
-        ;;
-    log)
-        ...
-        # add the line below
-        sudo journalctl -x --no-pager -u data_collector.service
-        ;;
-    ```
-
-1. Restart BerryNet
-
-    ```
-    $ berrynet-manager stop
-    $ berrynet-manager start
     ```
