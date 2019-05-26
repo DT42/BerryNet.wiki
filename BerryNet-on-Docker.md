@@ -27,7 +27,7 @@ docker exec -i -t <instance ID> /bin/bash
 
   ```
   apt update
-  apt install git sudo wget lsb-release
+  apt install git sudo wget lsb-release software-properties-common
   ```
 
 2. git clone BerryNet.
