@@ -9,7 +9,7 @@
  Thus we start with /sbin/init. Also we need to allow to use USB camera inside.
 
 ```
-docker run -d --privileged -v /sys/fs/cgroup:/sys/fs/cgroup:ro -v /dev/bus/usb:/dev/bus/usb --device /dev/video0:/dev/video0 ubuntu /sbin/init
+docker run -d --privileged -v /sys/fs/cgroup:/sys/fs/cgroup:ro -v /dev/bus/usb:/dev/bus/usb --device /dev/video0:/dev/video0 ubuntu:xenial /sbin/init
 ```
 
 ## Login into the docker
