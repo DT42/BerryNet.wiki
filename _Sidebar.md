@@ -52,7 +52,7 @@
 
 # Developer
 
-[[Design]]
+[[Architecture]]
 
 #
 
