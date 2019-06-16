@@ -50,6 +50,10 @@
 
 [[Repository]]
 
+# Developer
+
+[[Design]]
+
 #
 
 [back to home](https://github.com/DT42/BerryNet/wiki)
