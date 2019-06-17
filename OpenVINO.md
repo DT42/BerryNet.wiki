@@ -4,7 +4,11 @@
 1. Install OpenVINO packages
 
     ```
+    # Ubuntu xenial and bionic
     $ sudo apt-get install openvino
+
+    # Raspbian
+    # WIP
     ```
 
 1. (Optional) Install example classification or detection models for Intel NCS2 (FP16 model)
