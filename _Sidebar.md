@@ -26,6 +26,8 @@
 
 [[Darknet]]
 
+[[OpenVINO]]
+
 [[Movidius]]
 
 [[Caffe2]]
