@@ -16,3 +16,13 @@
     # detection
     $ sudo apt-get install mobilenet-ssd-openvino
     ```
+
+# Setup
+
+1. Initialize OpenVINO execution environment
+
+    Add this line below into shell's config file, e.g. `$HOME/.bashrc`, or run it manually in your console every time:
+
+    ```
+    source /opt/intel/openvino_2019.1.144/bin/setupvars.sh
+    ```
