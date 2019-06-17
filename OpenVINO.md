@@ -1,4 +1,4 @@
-# Install OpenVINO
+# Installation
 
 1. [Setup BerryNet repository](https://github.com/DT42/BerryNet-repo)
 1. Install OpenVINO packages
