@@ -8,7 +8,7 @@
     $ sudo apt-get install openvino
 
     # Raspbian
-    # WIP
+    $ sudo apt-get install openvino-rpi
     ```
 
 1. (Optional) Install example classification or detection models for Intel NCS2 (FP16 model)
