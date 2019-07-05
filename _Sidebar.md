@@ -22,19 +22,19 @@
 
 # BerryNet Engines
 
-[[TensorFlow]]
-
 [[Darknet]]
 
 [[OpenVINO]]
 
+[[TensorFlow Lite]]
+
 [[Movidius]]
+
+[[TensorFlow]]
 
 [[Caffe2]]
 
 [[Caffe]]
-
-[[TensorFlow Lite]]
 
 [[MXNet]]
 
