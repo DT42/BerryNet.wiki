@@ -28,6 +28,8 @@
 
 [[TensorFlow Lite]]
 
+[[Google Coral]]
+
 [[Movidius]]
 
 [[TensorFlow]]
