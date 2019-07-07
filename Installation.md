@@ -92,7 +92,14 @@ If the installation fails, you can
 
 and we will try our best to check it.
 
----
+# Release History
+
+All the Raspbian images is available on https://downloads.raspberrypi.org/
+
+BerryNet releases base
+
+* v3.5.1: 2019-04-08 stretch
+
 # In The Future
 
 We are packaging BerryNet and its dependencies to be Debian packages. The long-term goal is to make all the packages followed Debian policy can be available in Debian by default.
