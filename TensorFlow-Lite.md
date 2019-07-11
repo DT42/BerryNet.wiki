@@ -1,3 +1,7 @@
+# Demo Video
+
+[![Demo: BerryNet object detection on Raspberry Pi 4](https://img.youtube.com/vi/zgDwGA90P6k/0.jpg)](https://www.youtube.com/watch?v=zgDwGA90P6k)
+
 # Installation
 
 Run the `install_tensorflow` function in `configure`. BerryNet dev team is making this to be easier and clearer.
