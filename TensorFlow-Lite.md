@@ -13,7 +13,7 @@ Use TFLite detector service and `mobilenet-ssd-coco-tflite` model package as exa
 1. Start detector service
 
     ```
-    rpi $ python3 tflite_service.py \
+    $ python3 tflite_service.py \
         --service detector \
         --model /usr/share/dlmodels/mobilenet-ssd-coco-tflite-2.0.0/model.tflite \
         --label /usr/share/dlmodels/mobilenet-ssd-coco-tflite-2.0.0/labels.txt \
