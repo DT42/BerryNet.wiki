@@ -2,25 +2,28 @@
 
 Run the `install_tensorflow` function in `configure`. BerryNet dev team is making this to be easier and clearer.
 
-# Test OpenVINO Engine Manually
+# Test TFLite Engine Manually
 
-Use TFLite detector service and `mobilenet-ssd-lite-coco-tflite` model package as example.
+Use TFLite detector service and `mobilenet-ssd-coco-tflite` model package as example.
 
 1. Start detector service
 
     ```
-    $ python3 /usr/lib/python3/dist-packages/berrynet/service/tflite_service.py \
+    rpi $ python3 tflite_service.py \
         --service detector \
-        --model /usr/share/dlmodels/mobilenet-ssd-lite-coco-tflite-2.0.0/detect.tflite \
-        --label /usr/share/dlmodels/mobilenet-ssd-lite-coco-tflite-2.0.0/labels.txt \
+        --model /usr/share/dlmodels/mobilenet-ssd-coco-tflite-2.0.0/model.tflite \
+        --label /usr/share/dlmodels/mobilenet-ssd-coco-tflite-2.0.0/labels.txt \
         --service_name tfdetector \
+        --num_threads 4 \
         --draw \
         --debug
-    [D 190705 15:38:29 tflite_service:128] model filepath: /usr/share/dlmodels/mobilenet-ssd-lite-coco-tflite-2.0.0/detect.tflite
-    [D 190705 15:38:29 tflite_service:129] label filepath: /usr/share/dlmodels/mobilenet-ssd-lite-coco-tflite-2.0.0/labels.txt
+    /usr/lib/python3.7/importlib/_bootstrap.py:219: RuntimeWarning: compiletime version 3.5 of module 'tensorflow.python.framework.fast_tensor_util' does not match runtime version 3.7
+      return f(*args, **kwds)
+    [D 190711 11:50:17 tflite_service:174] model filepath: /usr/share/dlmodels/mobilenet-ssd-coco-tflite-2.0.0/model.tflite
+    [D 190711 11:50:17 tflite_service:175] label filepath: /usr/share/dlmodels/mobilenet-ssd-coco-tflite-2.0.0/labels.txt
     INFO: Initialized TensorFlow Lite runtime.
-    [D 190705 15:38:29 __init__:11] Connected with result code 0
-    [D 190705 15:38:29 __init__:13] Subscribe topic berrynet/data/rgbimage
+    [D 190711 11:50:17 __init__:11] Connected with result code 0
+    [D 190711 11:50:17 __init__:13] Subscribe topic berrynet/data/rgbimage
     ```
 
 1. Send image to service by camera client
