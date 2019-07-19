@@ -6,12 +6,12 @@ This tutorial will share how to create a simple surveillance system in your home
 
 In this tutorial, we will use these HWs:
 
-* Raspberry Pi 3
+* Raspberry Pi 3 or 4
 * RPi camera v2
 
 # Setup
 
-After followed the steps in [[Installation]], your RPi3 should be ready to run BerryNet.
+After followed the steps in [[Installation]], your RPi should be ready to run BerryNet.
 
 # Run BerryNet as Surveillance Application
 
@@ -19,7 +19,7 @@ After followed the steps in [[Installation]], your RPi3 should be ready to run B
 
 BerryNet starts an example detection application by default:
 
-![](https://user-images.githubusercontent.com/292790/58014642-e1959e80-7b2b-11e9-9a3b-6e457a561bff.png)
+![](https://user-images.githubusercontent.com/292790/61530337-56b32080-aa56-11e9-82f6-eccd0202f630.png)
 
 All the services' status should be "RUNNING".
 
@@ -29,11 +29,15 @@ We will see the detection result on Freeboard by following [the steps](https://g
 
 ## Launch Camera Client
 
-Camera client is started automatically after booted, so RPi camera or USB camera will keep capturing frame in FPS 0.3 in background.
+Camera client is started automatically after booted, so RPi camera or USB camera will keep capturing frame in FPS 6 in background.
 
 The dashboard will keep updating the inference image and text results on it:
 
 ![](https://user-images.githubusercontent.com/292790/58022834-e87adc00-7b40-11e9-97ce-be1606f91480.png)
+
+## For Raspberry Pi 3
+
+Please change the camera client's FPS from 6 to 2 in the [default configuration](https://github.com/DT42/BerryNet/wiki/Configuration), and reboot the system.
 
 ## Next
 
