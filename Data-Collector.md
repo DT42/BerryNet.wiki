@@ -10,7 +10,7 @@ Steps to enable data collector:
 
     ```
     {
-        "berrynet/engine/darknet/result": "self.update"
+        "berrynet/engine/tflitedetector/result": "self.update"
     }
     ```
 
