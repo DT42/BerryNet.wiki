@@ -14,7 +14,7 @@ If your BerryNet is running the default detection engine, you can click `LOAD FR
 
 ![](https://user-images.githubusercontent.com/292790/58027370-0f3e1000-7b4b-11e9-8a6f-db0bf5a21cad.png)
 
- and choose the [default configuration](https://raw.githubusercontent.com/DT42/BerryNet/master/config/dashboard-darknet.json) (or at `<berrynet-src>/config/dashboard-darknet.json`). After the configuration is loaded, Freeboard will look like
+ and choose the [default configuration](https://raw.githubusercontent.com/DT42/BerryNet/master/config/dashboard-tflitedetector.json) (or at `<berrynet-src>/config/dashboard-tflitedetector.json`). After the configuration is loaded, Freeboard will look like
 
 ![](https://user-images.githubusercontent.com/292790/58022824-e31d9180-7b40-11e9-8706-8091d8640920.png)
 
