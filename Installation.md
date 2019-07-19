@@ -1,4 +1,4 @@
-There are three ways to install BerryNet:
+There are two ways to install BerryNet:
 
 1. Install from pre-built image
 1. Install from source
