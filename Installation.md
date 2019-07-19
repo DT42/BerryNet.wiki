@@ -10,13 +10,13 @@ If the reference command listed below starts with
 
 # Install From Pre-Built Image
 
-1. Download the [latest image](https://s3.amazonaws.com/berrynet/images/2019-05-24-raspbian-stretch-berrynet.zip). To check the integrity of the downloaded image, you can check the md5sum of the image and compare it with the [checksum file](https://s3.amazonaws.com/berrynet/images/2019-05-24-raspbian-stretch-berrynet.md5sum).
+1. Download the [latest image](https://berrynet.s3.amazonaws.com/images/2019-07-15-raspbian-buster-berrynet.zip). To check the integrity of the downloaded image, you can check the md5sum of the image and compare it with the [checksum file](https://berrynet.s3.amazonaws.com/images/2019-07-15-raspbian-buster-berrynet.md5sum).
 
     Assuming that the image is saved to `/home/DT42/Downloads/` directory.
 
     ```
-    host $ md5sum /home/DT42/Downloads/2019-05-24-raspbian-stretch-berrynet.zip
-    2f9c281ca2041e362957b52a6fc481a9  2019-05-24-raspbian-stretch-berrynet.zip
+    host $ md5sum /home/DT42/Downloads/2019-07-15-raspbian-buster-berrynet.zip
+    8bda8053a69995814a0ca6fa60b1d49e  2019-07-15-raspbian-buster-berrynet.zip
     ```
     
     You can get older releases from [prior release notes](https://github.com/DT42/BerryNet/releases)
@@ -26,17 +26,17 @@ If the reference command listed below starts with
     Assuming that the inserted SD card is represented as `/dev/sdb` on system. (If you see other similar device notes like `/dev/sdb1` or `/dev/sdb2`, you can ignore them without causing any problem.)
 
     ```
-    host $ unzip -p 2019-05-24-raspbian-stretch-berrynet.zip | sudo dd of=/dev/sdb bs=4M conv=fsync status=progress
+    host $ unzip -p 2019-07-15-raspbian-buster-berrynet.zip | sudo dd of=/dev/sdb bs=4M conv=fsync status=progress
     ```
 
     Your SD card size has to be >= **8GB**.
 
-1. Boot RPi3 with the SD card, and login.
+1. Boot RPi with the SD card, and login.
 
-    1. Connect keyboard, mouse, and monitor to RPi3.
-    1. Insert SD card to RPi3.
-    1. Connect camera to RPi3.
-    1. Connect power adapter to RPi3.
+    1. Connect keyboard, mouse, and monitor to RPi.
+    1. Insert SD card to RPi.
+    1. Connect camera to RPi.
+    1. Connect power adapter to RPi.
     1. Login, the default user name and password are
 
         * username: `pi`
@@ -56,7 +56,7 @@ If the reference command listed below starts with
 
     and choose "Advanced Options" -> "Expend Filesystem".
 
-1. Reboot RPi3 and login again.
+1. Reboot RPi and login again.
 1. BerryNet default detection application is running in background after booting.
 
 # Install From Source
@@ -98,6 +98,7 @@ All the Raspbian images is available on https://downloads.raspberrypi.org/
 
 BerryNet releases base
 
+* v3.7.0: 2019-07-10 buster
 * v3.5.1: 2019-04-08 stretch
 
 # In The Future
