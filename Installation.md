@@ -56,6 +56,15 @@ If the reference command listed below starts with
 
     and choose "Advanced Options" -> "Expend Filesystem".
 
+1. (Optional) Update to the latest BerryNet
+
+    The default BerryNet in the image is verified. If you are interested in the latest features, you can update BerryNet by executing the commands:
+
+    ```
+    rpi $ sudo apt update
+    rpi $ sudo apt install -y berrynet
+    ```
+
 1. Reboot RPi and login again.
 1. BerryNet default detection application is running in background after booting.
 
