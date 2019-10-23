@@ -1,3 +1,9 @@
+|Crypto|Wallet Address|
+|:--:|--|
+|![](https://github.com/atomiclabs/cryptocurrency-icons/raw/master/32/icon/btc.png)|`bc1qnynxdh8nlyvkgfvyw3fl22yfcvrkmqzscg2k6f`|
+|![](https://github.com/atomiclabs/cryptocurrency-icons/raw/master/32/icon/eth.png)|`0x88659538ABb056E106683F31F8FBc2f0F0aDa136`|
+|![](https://github.com/atomiclabs/cryptocurrency-icons/raw/master/32/icon/bnb.png)|`bnb1ewlh3gequz5w3ewy5urj952rs5l0kfzh5tphkj`|
+
 # Why Donate
 
 First, thank you for your generosity and for reading this page.
@@ -22,6 +28,10 @@ We will make the receipts of every cost public if its financial support comes fr
 If you think that BerryNet will be even more helpful for the world to have some features and you are willing to provide financial support, please feel free to contact us or open a feature request on the GitHub issue.
 
 We promise that the working outputs will always be open and available to everyone.
+
+# Donor List
+
+If you are willing to be shown on the donor list, please send your name and donation amount to <bofu AT dt42.io>. We will update the list to thank your generosity.
 
 ---
 Thank you for believing in free software together.
