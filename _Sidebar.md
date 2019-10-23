@@ -54,6 +54,8 @@
 
 [[Repository]]
 
+[[Donation]]
+
 # Developer
 
 [[Architecture]]
