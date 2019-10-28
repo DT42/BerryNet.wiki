@@ -1,8 +1,20 @@
+# One-Time Donations
+
+We accept donations through these channels:
+
 |Crypto|Wallet Address|
 |:--:|--|
 |![](https://github.com/atomiclabs/cryptocurrency-icons/raw/master/32/icon/btc.png)|`bc1qnynxdh8nlyvkgfvyw3fl22yfcvrkmqzscg2k6f`|
 |![](https://github.com/atomiclabs/cryptocurrency-icons/raw/master/32/icon/eth.png)|`0x88659538ABb056E106683F31F8FBc2f0F0aDa136`|
 |![](https://github.com/atomiclabs/cryptocurrency-icons/raw/master/32/icon/bnb.png)|`bnb1ewlh3gequz5w3ewy5urj952rs5l0kfzh5tphkj`|
+
+|Website|Link|
+|:--:|--|
+|![](https://user-images.githubusercontent.com/292790/67652980-59d97900-f982-11e9-98d5-2f0e19f64139.png)|https://www.paypal.me/berrynet|
+
+# Recurring Pledges
+
+* [Become a backer or sponsor on Open Collective](https://opencollective.com/berrynet).
 
 # Why Donate
 
