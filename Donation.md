@@ -41,9 +41,11 @@ If you think that BerryNet will be even more helpful for the world to have some 
 
 We promise that the working outputs will always be open and available to everyone.
 
-# Donor List
+# Backer List
 
-If you are willing to be shown on the donor list, please send your name and donation amount to <bofu AT dt42.io>. We will update the list to thank your generosity.
+Your name will be shown on the [backer list](https://github.com/DT42/BerryNet/blob/master/BACKERS.md) by default.
+
+If you do not want to be listed, please send your name to `bofu AT dt42.io` and we will update the lis.
 
 ---
 Thank you for believing in free software together.
