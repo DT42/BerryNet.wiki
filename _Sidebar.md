@@ -16,6 +16,8 @@
 
 [[Data Collector]]
 
+[[Telegram]]
+
 [[LINE Client]]
 
 [[Email]]
