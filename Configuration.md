@@ -60,3 +60,24 @@ If you install BerryNet from source, please configure RPi by the steps:
                     `-- No compose key
                         `-- No X server termination hotkey
     ```
+
+## Wi-Fi Configuration
+
+To configure Wi-Fi manually, there are two methods:
+
+1. Use the `raspi-config` command and the GUI interface.
+1. Edit `/etc/wpa_supplicant/wpa_supplicant.conf`.
+
+    A working example looks like below:
+
+    ```
+    $ cat wpa_supplicant.conf 
+    ctrl_interface=/var/run/wpa_supplicant
+    update_config=1
+    country=TW
+
+    network={
+            ssid="MyAP"
+            psk="B3rryN3t"
+    }
+    ```
