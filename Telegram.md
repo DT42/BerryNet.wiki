@@ -23,6 +23,21 @@ You can receive the notification images (image with classification or detection 
     $ bn_telegram --token <token>
     ```
 
+    The token parameter can be a token string or a token filepath:
+
+      * Token string
+        * Example: `1234567890:ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghi`
+      * The filepath of the configuration file
+        * Any filepath is okay and we suggest `$HOME/.config/berrynet/telegram.json`.
+        * Configuration file format
+
+            ```
+            $ cat $HOME/.config/berrynet/telegram.json
+            {
+                "token": "<telegram-token>"
+            }
+            ```
+
     Note: `bn_telegram` is not in the latest system image. You can download the [source code](https://github.com/DT42/BerryNet/blob/master/berrynet/client/telegram_bot.py) and run `python3 telegram_bot.py ...` before we update the system image.
 
 1. Send `/camera` to your bot.
