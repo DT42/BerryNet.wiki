@@ -36,6 +36,8 @@ Use TFLite detector service and `mobilenet-ssd-coco-tflite` model package as exa
     $ bn_camera --mode file --filepath <image-filepath>
     ```
 
+    Example image: `wget https://github.com/pjreddie/darknet/raw/master/data/dog.jpg`
+
 1. You should see the inference results on detector's terminal
 
     ```             
