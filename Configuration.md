@@ -72,7 +72,7 @@ To configure Wi-Fi manually, there are two methods:
 
     ```
     $ cat wpa_supplicant.conf 
-    ctrl_interface=/var/run/wpa_supplicant
+    ctrl_interface=/var/run/wpa_supplicant GROUP=netdev
     update_config=1
     country=TW
 
