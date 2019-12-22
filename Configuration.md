@@ -79,5 +79,6 @@ To configure Wi-Fi manually, there are two methods:
     network={
             ssid="MyAP"
             psk="B3rryN3t"
+            key_mgmt=WPA-PSK
     }
     ```
