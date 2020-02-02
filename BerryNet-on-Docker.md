@@ -2,9 +2,9 @@
 
  This page describe how to run BerryNet inside the Docker. The host os is currently on Debian or Ubuntu.
 
-## Create a berrynet-stretch image.
+## Create a berrynet-buster image.
 ```
-docker build -t berrynet-stretch ./docker
+docker build -t berrynet-buster ./docker
 ```
 
 ## Create a privileged Ubuntu docker instance.
@@ -13,7 +13,7 @@ docker build -t berrynet-stretch ./docker
  Thus we start with /sbin/init. Also we need to allow to use USB camera inside.
 
 ```
-docker run -d --privileged -v /sys/fs/cgroup:/sys/fs/cgroup:ro -v /dev/bus/usb:/dev/bus/usb --device /dev/video0:/dev/video0 berrynet-stretch /sbin/init
+docker run -d --privileged -v /sys/fs/cgroup:/sys/fs/cgroup:ro -v /dev/bus/usb:/dev/bus/usb --device /dev/video0:/dev/video0 berrynet-buster /sbin/init
 ```
 
 ## Login into the docker
